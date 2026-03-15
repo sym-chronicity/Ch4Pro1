@@ -6,7 +6,8 @@ Programmer: Avery Ayers
 
 Due Date: 03/15/2026
 
-Requirements: Screen Capture of assignment from Book. or a summary.
+Requirements: Create a program that determines the number of days in a month
+given the month and year, accounting for leapyears.
 
 
 
